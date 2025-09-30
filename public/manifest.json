@@ -1,0 +1,14 @@
+{
+  "short_name": "Spyrates Timer",
+  "name": "A Timer App for The Spyrate Games",
+  "icons": [
+    {
+      "src": "SoTicon.svg",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
