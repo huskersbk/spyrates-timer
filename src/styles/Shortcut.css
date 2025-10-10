@@ -1,0 +1,26 @@
+.shortKey {
+    height: 4vw;
+    width: 4vw;
+    position: absolute;
+    color: transparent;
+    left: 91%;
+    top: 13%;
+    cursor: pointer;
+    border-width: 0px;
+    background: url("../media/images/shortcut.svg") no-repeat center;
+    background-size: contain;
+}
+
+.shortKey:focus {
+    outline: none;
+}
+
+.shortcutDialog {
+    white-space: pre-line;
+    border-radius: 10px;
+    border: 2px solid #202020;
+    padding: 10px;
+    font-size: 2vw;
+    background-color: #242424;
+    color: white;
+}

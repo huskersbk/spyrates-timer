@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="112.91199mm"
+   height="117.09526mm"
+   viewBox="0 0 112.91199 117.09526"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="shortcut.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.57549102"
+     inkscape:cx="125.97938"
+     inkscape:cy="351.00461"
+     inkscape:window-width="1536"
+     inkscape:window-height="890"
+     inkscape:window-x="-6"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g4" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-72.070705,-18.334375)">
+    <g
+       id="g4">
+      <g
+         id="g5"
+         style="mix-blend-mode:lighten;fill:#00f89e;fill-opacity:1">
+        <rect
+           style="fill:#00f89e;fill-opacity:1;stroke-width:0.28131"
+           id="rect1"
+           width="96.088234"
+           height="11.493808"
+           x="116.92423"
+           y="-34.821899"
+           transform="rotate(40.298769)" />
+        <rect
+           style="fill:#00f89e;fill-opacity:1;stroke-width:0.253319"
+           id="rect2"
+           width="10.574303"
+           height="25.286377"
+           x="196.68118"
+           y="-26.488005"
+           transform="rotate(40.298769)" />
+        <rect
+           style="fill:#00f89e;fill-opacity:1;stroke-width:0.264583"
+           id="rect3"
+           width="13.332817"
+           height="20.688856"
+           x="175.31277"
+           y="-25.167091"
+           transform="rotate(40.298769)" />
+        <ellipse
+           style="fill:#00f89e;fill-opacity:1;stroke-width:0.264583"
+           id="path3"
+           ry="28.964396"
+           rx="21.838234"
+           cy="-28.845116"
+           cx="102.90179"
+           transform="rotate(40.298769)" />
+      </g>
+    </g>
+  </g>
+</svg>

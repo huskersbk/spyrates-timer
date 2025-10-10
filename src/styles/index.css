@@ -14,7 +14,7 @@ code {
 
 .App {
   position: relative;
-  background-image: url("SpyratesTimer.svg");
+  background-image: url("../media/images/timerBG.svg");
   background-color: #2A2A2A;
   background-size: contain;
   background-repeat: no-repeat;
